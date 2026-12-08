@@ -1,39 +1,41 @@
 # Advent of Code 2026 - Day 2: Fulminating Farmland
 from pathlib import Path
 
-# Read the input file that sits next to this script
-program = (Path(__file__).parent / "input02.txt").read_text().strip()
+COLORS = "roygbv"
 
-print("Number of instructions:", len(program))
-print("First 10:", program[:10])
-print(set(program))
-colors = "roygbv"
-pos = 0       # robot starts at red
-total = 0
 
-for letter in program:
-    steps = 0
-    pos=colors.index(letter)-pos
-    if pos<=0:
-        pos=pos+len(colors)
-    total=total+abs(pos)
-    pos = colors.index(letter)
-print("Total distance:", total)
+def part1(program):
+    pos = 0          # robot starts at red
+    total = 0
+    for letter in program:
+        if letter not in COLORS:
+            continue
+        target = COLORS.index(letter)
+        distance = target - pos
+        if distance <= 0:
+            distance += 6
+        total += distance
+        pos = target
+    return total
 
-# ---------- Part 2 ----------
-bag={}
-for c in colors:
-    bag[c]=program.count(c) #how many 
-pos=0
-total2=0
-for c in"rvbgyo":
-    if bag[c]==0:
-        continue
-    target=colors.index(c)
-    arrive=target-pos
-    if arrive<=0:
-        arrive=arrive+6
-    total2=total2+arrive
-    total2=total2+6*(bag[c]-1)
-    pos=target
-print("Total distance part 2:", total2)
+
+def part2(program):
+    bag = {c: program.count(c) for c in COLORS}
+    pos = 0
+    total = 0
+    for c in "rvbgyo":               # go backwards, colour by colour
+        if bag[c] == 0:
+            continue
+        target = COLORS.index(c)
+        arrive = target - pos
+        if arrive <= 0:
+            arrive += 6
+        total += arrive + 6 * (bag[c] - 1)
+        pos = target
+    return total
+
+
+if __name__ == "__main__":
+    program = (Path(__file__).parent / "input02.txt").read_text().strip()
+    print("Part 1:", part1(program))
+    print("Part 2:", part2(program))
