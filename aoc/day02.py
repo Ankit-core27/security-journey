@@ -5,7 +5,7 @@ COLORS = "roygbv"
 
 
 def part1(program):
-    pos = 0          # robot starts at red
+    pos = 0  # robot starts at red
     total = 0
     for letter in program:
         if letter not in COLORS:
@@ -23,7 +23,7 @@ def part2(program):
     bag = {c: program.count(c) for c in COLORS}
     pos = 0
     total = 0
-    for c in "rvbgyo":               # go backwards, colour by colour
+    for c in "rvbgyo":  # go backwards, colour by colour
         if bag[c] == 0:
             continue
         target = COLORS.index(c)
