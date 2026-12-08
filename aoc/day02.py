@@ -19,3 +19,21 @@ for letter in program:
     total=total+abs(pos)
     pos = colors.index(letter)
 print("Total distance:", total)
+
+# ---------- Part 2 ----------
+bag={}
+for c in colors:
+    bag[c]=program.count(c) #how many 
+pos=0
+total2=0
+for c in"rvbgyo":
+    if bag[c]==0:
+        continue
+    target=colors.index(c)
+    arrive=target-pos
+    if arrive<=0:
+        arrive=arrive+6
+    total2=total2+arrive
+    total2=total2+6*(bag[c]-1)
+    pos=target
+print("Total distance part 2:", total2)
