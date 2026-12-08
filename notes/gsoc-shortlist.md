@@ -3,7 +3,7 @@ Based on GSoC 2026 participants (2027 list not announced yet).
 
 | # | Org / Project | What it does | Language | Fit for me |
 |---|---|---|---|---|
-| 1 | **PSF → CVE Binary Tool** (github.com/intel/cve-bin-tool) | Scans software for known vulnerable components (CVEs) | Python | Pure Python + security; history of easy starter issues |
+| 1 | **PSF → CVE Binary Tool** (github.com/ossf/cve-bin-tool) | Scans software for known vulnerable components (CVEs) | Python | Pure Python + security; history of easy starter issues |
 | 2 | **OWASP** (Pygoat, BLT, FinBot) | Open-source security tools; 2026 focus on agentic AI security (FinBot) | Python / Django | Closest match to AI security |
 | 3 | **The Honeynet Project** (IntelOwl, GreedyBear) | Threat intelligence and honeypot tools | Python, Django, Docker | Real security tooling; needs Docker later |
 
