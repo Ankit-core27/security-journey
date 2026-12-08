@@ -19,3 +19,8 @@ Backup: OWASP (FinBot / Pygoat) for the AI security angle.
 
 ## Rule
 No GSoC contributions until 17 Jan 2027. Vacation push comes first.
+
+## Verified (8 Dec 2026)
+- CVE Binary Tool: repo moved to github.com/ossf/cve-bin-tool · 1.8k stars · last commit: minutes ago · 130 issues / 93 PRs · 3 good first issues (high competition)
+- OWASP Pygoat: 356 stars · last commit: last month · 23 issues / 20 PRs · 0 good first issues (low competition, small codebase)
+- OWASP BLT: GitHub repo not found (moved?), needs Docker → check later via owasp.org/www-project-blt
