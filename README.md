@@ -18,7 +18,7 @@ Everything I learn goes here: code, notes and write-ups.
 | `cs50p/` | Harvard CS50P lectures and problem sets |
 | `aoc/` | Advent of Code 2026 solutions (inputs not shared, per AoC rules) |
 | `dsa/` | NeetCode 150 solutions |
-| `notes/` | Security notes: TryHackMe rooms (`thm-*`) and Advent of Cyber (`aocyber-*`) |
+| `notes/` | Security notes: TryHackMe rooms (`thm-*`), Advent of Cyber (`aocyber-*`) and GSoC prep (`gsoc-*`) |
 | `week-01/` | Early notes (archive) |
 
 ## 📊 Progress
