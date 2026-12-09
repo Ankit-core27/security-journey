@@ -1,5 +1,5 @@
-name=input("What is your name? ")
-name=name.strip().title()
+name = input("What is your name? ")
+name = name.strip().title()
 match name:
     case "Harry" | "Hermione" | "Ron":
         print("Gryffindor")
