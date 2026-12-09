@@ -45,3 +45,25 @@ Link an issue: `fixes: #123`
 ## 6. Git identity
 `git config --global user.email "273948686+Ankit-core27@users.noreply.github.com"`
 Needed on every new machine (incl. Linux Mint), or commits won't count on GitHub.
+
+## 7. Linux Mint setup (9 Dec 2026)
+- Laptop: Lenovo IdeaPad 3, Windows 11 + Linux Mint 22.3 dual boot.
+- Boot into Mint: restart → tap **F12** → choose **ubuntu** (= Linux Mint).
+- Python 3.12 + venv + pip + Git 2.43 ✅ · 72 GB free.
+
+## 8. SSH key for GitHub
+- `ssh-keygen -t ed25519 -C "<my noreply email>"` → creates a key pair in `~/.ssh/`
+- `id_ed25519` = PRIVATE key → never share · `id_ed25519.pub` = public → added to GitHub (Settings → SSH keys)
+- Test: `ssh -T git@github.com` → "Hi Ankit-core27!"
+- Concept: public-key cryptography. GitHub locks a challenge with my public key; only my private key can open it.
+
+## 9. Fork workflow (contributing to other people's repos)
+- **Fork** = my copy on GitHub · **origin** = my fork · **upstream** = original repo
+- `git clone git@github.com:Ankit-core27/<repo>.git`
+- `git remote add upstream https://github.com/<org>/<repo>.git`
+- Push to my fork → open PR from fork to original.
+
+## 10. venv (Linux Mint)
+- `python3 -m venv venv` → `source venv/bin/activate` → prompt shows `(venv)`
+- Mint blocks system-wide pip installs, so always use a venv.
+- `pip install -e ".[dev]"` = editable install + dev tools.
