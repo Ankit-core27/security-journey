@@ -24,11 +24,12 @@ Everything I learn goes here: code, notes and write-ups.
 ## 📊 Progress
 | Track | Progress |
 |---|---|
-| CS50P | Lectures 0–1 · Problem Set 0 ✅ · Problem Set 1 🟡 |
-| Advent of Code 2026 | Day 2 ⭐⭐ |
+| CS50P | Lectures 0–1 · Problem Set 0 ✅ · Problem Set 1 🟡 (deep, bank) |
+| Advent of Code 2026 | Days 1–3 ⭐ (Day 2–3 with pytest tests) |
 | TryHackMe | Offensive Security Intro ✅ |
 | Advent of Cyber 2026 | Day 1 ✅ |
 | NeetCode 150 | 0 / 150 |
+| GSoC prep | CVE Binary Tool set up on Linux Mint · target issue #3674 |
 
 ## 🏆 Highlights
 - Top 10 — Shakti Hackathon 2026
